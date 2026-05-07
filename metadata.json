@@ -1,0 +1,6 @@
+{
+  "name": "Bonjour",
+  "description": "Un site extrêmement simple qui affiche 'Bonjour Hanaé'.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
